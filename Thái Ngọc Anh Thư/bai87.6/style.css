@@ -1,0 +1,12 @@
+.content {
+  width: 400px;
+  height: 900px;
+  background: gray;
+  overflow: auto;
+}
+
+h2 {
+  background: pink;
+  position: sticky;
+  top: 0;
+}
